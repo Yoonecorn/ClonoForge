@@ -93,6 +93,6 @@ python3 "$SOURCE/examples/verify_paired.py" result
 printf 'Tutorial directory: %s\n' "$WORK"
 ```
 
-The verifier should report `"status": "PASS"`, `"qualified": 3` and `"qualified_groups": 2`. It checks file hashes, sizes, FASTQ framing and count relationships. It does not establish biological accuracy. In `result`, find `completion.json`, `qualified.fastq`, `m3_completion.json`, and `m3_consensus-pass.fastq`. The last line gives the tutorial directory. A fresh run makes a different directory.
+The verifier should report `"status": "PASS"`, `"qualified": 3` and `"qualified_groups": 2`. It checks file hashes, sizes, FASTQ framing, exclusion totals, assembly counts and group size bounds. It does not establish biological accuracy. In `result`, find `completion.json`, `qualified.fastq`, `m3_completion.json`, and `m3_consensus-pass.fastq`. The last line gives the tutorial directory. A fresh run makes a different directory.
 
 For your own samples, first read [Choose settings in the user manual](USER_MANUAL.md). Check your assay layout and keep the input files unchanged.
